@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Österreichische Meisterschaft im Speed Puzzeln</title>
+<meta name="description" content="Puzzleverein Österreich – Verein zur Förderung des Puzzelns">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+  <script src="https://kit.fontawesome.com/f23f295015.js" crossorigin="anonymous"></script>
+<style>
+  /* Nur für die Meisterschaftsseite: Bewerbs-Karten */
+  .speed-intro{max-width:68ch}
+  .bewerbe-titel{margin-top:48px}
+  .bewerbe{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:20px}
+  .bewerb{background:#fff;border:2px solid var(--ink);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:6px 6px 0 var(--c);transition:transform .15s,box-shadow .15s}
+  .bewerb:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--c)}
+  .bewerb-bild{background:var(--t);border-bottom:2px solid var(--ink);display:grid;place-items:center;padding:18px 12px 10px}
+  .bewerb-bild img{width:100%;max-width:200px;height:auto}
+  .bewerb-text{padding:20px 22px 22px}
+  .bewerb h3{font-size:1.6rem;font-weight:800;margin:0 0 12px;color:var(--c)}
+  .bewerb-fakten{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:6px}
+  .bewerb-fakten li{background:var(--t);border-radius:999px;padding:4px 12px;font-size:.9rem;font-weight:700}
+  .bewerb-fakten b{font-weight:800}
+  .bewerb p{margin:0;color:var(--muted)}
+  @media (max-width:860px){.bewerbe{grid-template-columns:1fr;max-width:480px}}
+  @media (prefers-reduced-motion:reduce){.bewerb,.bewerb:hover{transition:none;transform:none}}
+</style>
+</head>
+<body>
+<!-- ===== MENÜ (bei Änderungen in allen Seiten gleich anpassen) ===== -->
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Puzzleverein Österreich – Startseite">
+      <img src="assets/logo.png" width="56" height="56" style="height:56px" alt="Puzzleverein Österreich">
+      <span class="fallback">Puzzleverein Österreich</span>
+    </a>
+    <button class="burger" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
+    <nav class="main" id="hauptmenue" aria-label="Hauptmenü">
+      <ul>
+        <li><a href="aktuelles.html">Aktuelles</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="puzzle-swap.html">Puzzle Swap</a></li>
+        <li><a href="meisterschaft.html" aria-current="page">Meisterschaft</a></li>
+        <li><a class="cta" href="mitgliedschaft.html">Mitglied werden</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="inhalt">
+  <section class="page" aria-labelledby="h-championship">
+    <div class="page-head" style="--c:var(--sky)">
+      <div class="wrap">
+        <span class="eyebrow" style="color:var(--beige)">Puzzleverein Österreich</span>
+        <h1 id="h-championship">Österreichs Meisterschaft<br>im Speed Puzzeln</h1>
+        <p class="lead">Spannung, Konzentration und viele Puzzleteile: Stell dich der Puzzle-Herausforderung!</p>
+      </div>
+    </div>
+    <div class="edge" style="--c:var(--sky)"></div>
+
+    <div class="band">
+      <div class="wrap">
+        <div class="speed-intro">
+          <span class="eyebrow">Was ist Speed Puzzeln?</span>
+          <h2>Puzzeln auf Zeit</h2>
+          <p>Beim Speed Puzzeln geht es darum, ein Puzzle sp schnell wie möglich korrekt fertigzustellen. Die Uhr läuft, die Teile werden sortiert und nach und nach entsteht aus vielen Einzelteilen das fertige Motiv.</p>
+          <p>Bei unserer Meisterschaft treten Puzzle-Begeisterte in drei Kategorien gegeneinander an. Es geht um Konzentration, Überblick und – vor allem – die Freude am gemeinsamen Puzzeln.</p>
+        </div>
+
+        <!-- ===== Die drei Bewerbe ===== -->
+        <h2 class="bewerbe-titel">Drei Wettbewerbs-Kategorien</h2>
+        <div class="bewerbe">
+          <article class="bewerb" style="--c:var(--tomato);--t:#fde3de">
+            <div class="bewerb-bild"><img src="assets/bewerb-einzel.png" alt="" width="160" height="120"></div>
+            <div class="bewerb-text">
+              <h3>Einzel</h3>
+              <ul class="bewerb-fakten">
+                <li><b>1</b> Person</li>
+                <li><b>500</b> Teile</li>
+                <li>meist <b>90</b> Min.</li>
+              </ul>
+              <p>Eine Person puzzelt allein gegen die Zeit. Die schnellsten kommen weiter in die nächste Runde.</p>
+            </div>
+          </article>
+
+          <article class="bewerb" style="--c:var(--teal);--t:#d7efec">
+            <div class="bewerb-bild"><img src="assets/bewerb-paar.png" alt="" width="160" height="120"></div>
+            <div class="bewerb-text">
+              <h3>Paar</h3>
+              <ul class="bewerb-fakten">
+                <li><b>2</b> Personen</li>
+                <li><b>500</b> Teile</li>
+                <li><b>75</b> Min.</li>
+              </ul>
+              <p>Zwei Personen lösen ein 500er-Puzzle gemeinsam. Die schnellsten Paare kommen in die nächste Runde.</p>
+            </div>
+          </article>
+
+          <article class="bewerb" style="--c:var(--sky);--t:#dcecf8">
+            <div class="bewerb-bild"><img src="assets/bewerb-team.png" alt="" width="160" height="120"></div>
+            <div class="bewerb-text">
+              <h3>Team</h3>
+              <ul class="bewerb-fakten">
+                <li><b>3–4</b> Personen</li>
+                <li><b>1000 + 500</b> Teile</li>
+              </ul>
+              <p>Ein Team arbeitet an mehreren Puzzles hintereinander – bei der Österreichischen Meisterschaft an einem 1000er- und einem 500er-Puzzle.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="band ink">
+      <div class="wrap two" style="align-items:center">
+        <div>
+          <span class="eyebrow" style="color:var(--mustard)">Aktuelle Ausgabe</span>
+          <h2>Alle aktuellen Infos auf der Meisterschaftsseite</h2>
+          <p>Termine, Anmeldung und weitere Informationen findest du auf der externen Website zur aktuellen Meisterschaft.</p>
+        </div>
+        <div class="btns" style="margin-top:0">
+          <a class="btn primary" href="https://meisterschaft.puzzleverein.at/" target="_blank" rel="noopener">Zur aktuellen Meisterschaftsseite ↗<span class="sr"> (öffnet in neuem Tab)</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="band">
+      <div class="wrap">
+        <div class="sectionhead">
+          <div>
+            <span class="eyebrow">Ein Blick zurück</span>
+            <h2 style="margin:0">Foto-Impressionen</h2>
+          </div>
+          <p class="hint" style="margin:0">Hier sind ein paar Impressionen der letzten Meisterschaft:</p>
+        </div>
+        <!-- Fotos ergänzen -->
+        <div class="gallery" aria-label="Foto-Impressionen von den Meisterschaften">
+          <figure><div class="photo-placeholder" role="img" aria-label="Platzhalter für Meisterschaftsfoto 1">Foto 01<small>Bild</small></div><figcaption>Impression von der Meisterschaft</figcaption></figure>
+          <figure><div class="photo-placeholder" role="img" aria-label="Platzhalter für Meisterschaftsfoto 2">Foto 02<small>xxx</small></div><figcaption>Impression von der Meisterschaft</figcaption></figure>
+          <figure><div class="photo-placeholder" role="img" aria-label="Platzhalter für Meisterschaftsfoto 3">Foto 03<small>xx</small></div><figcaption>Impression von der Meisterschaft</figcaption></figure>
+          <figure><div class="photo-placeholder" role="img" aria-label="Platzhalter für Meisterschaftsfoto 4">Foto 04<small>xx</small></div><figcaption>Impression von der Meisterschaft</figcaption></figure>
+          <figure><div class="photo-placeholder" role="img" aria-label="Platzhalter für Meisterschaftsfoto 5">Foto 05<small>xx</small></div><figcaption>Impression von der Meisterschaft</figcaption></figure>
+          <figure><div class="photo-placeholder" role="img" aria-label="Platzhalter für Meisterschaftsfoto 6">Foto 06<small>xx</small></div><figcaption>Impression von der Meisterschaft</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>Puzzleverein Österreich</h4>
+        <p style="opacity:.85;margin:0">Verein zur Förderung des Puzzelns<br>
+        <br>
+        <a href="https://www.instagram.com/puzzleverein_oesterreich/" target="_blank"><i class="fa fa-instagram" style="font-size: 24px;" aria-hidden="true"></i></a></p></p>
+      </div>
+      <div>
+        <h4>Verein</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="mitgliedschaft.html">Mitgliedschaft</a></li>
+          <li><a href="https://tauschen.puzzleverein.at/" target="_blank" rel="noopener">Puzzle Swap ↗</a></li>
+          <li><a href="https://meisterschaft.puzzleverein.at/" target="_blank" rel="noopener">Meisterschaft ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">© <span id="year"></span> Puzzleverein Österreich</div>
+  </div>
+</footer>
+<script src="assets/main.js"></script>
+</body>
+</html>

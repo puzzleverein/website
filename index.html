@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Puzzleverein Österreich</title>
+<meta name="description" content="Puzzleverein Österreich – Verein zur Förderung des Puzzelns">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+  <script src="https://kit.fontawesome.com/f23f295015.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+<!-- ===== MENÜ (bei Änderungen in allen Seiten gleich anpassen) ===== -->
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Puzzleverein Österreich – Startseite">
+      <img src="assets/logo.png" width="56" height="56" style="height:56px" alt="Puzzleverein Österreich">
+      <span class="fallback">Puzzleverein Österreich</span>
+    </a>
+    <button class="burger" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
+    <nav class="main" id="hauptmenue" aria-label="Hauptmenü">
+      <ul>
+        <li><a href="aktuelles.html">Aktuelles</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="puzzle-swap.html">Puzzle Swap</a></li>
+        <li><a href="meisterschaft.html">Meisterschaft</a></li>
+        <li><a class="cta" href="mitgliedschaft.html">Mitglied werden</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inhalt">
+  <section class="page" id="page-start" data-page="start" aria-labelledby="h-start">
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Puzzleverein Österreich</span>
+          <h1 id="h-start">Hier findet jedes Teil seinen Platz.</h1>
+          <p class="lead">Wir bringen Puzzle-Fans in ganz Österreich zusammen – bei Treffen, beim Tauschen und bei der Österreichischen Meisterschaft im Speed Puzzeln.</p>
+          <div class="btns">
+            <a class="btn primary" href="mitgliedschaft.html">Jetzt Mitglied werden</a>
+            <a class="btn ghost" href="ueber-uns.html">Wer wir sind</a>
+          </div>
+        </div>
+        <div class="mosaic" aria-label="Schnellzugriff">
+          <a class="tile t1" href="ueber-uns.html"><span>Der Verein</span><b>Über uns</b></a>
+          <a class="tile t2" href="meisterschaft.html"><span>Einmal im Jahr ↗</span><b>Meister&shy;schaft</b></a>
+          <a class="tile t3" href="mitgliedschaft.html"><span>Sei dabei!</span><b>Mitglied werden</b></a>
+          <a class="tile t4" href="puzzle-swap.html"><span>Für Mitglieder</span><b>Puzzle Swap</b></a>
+        </div>
+      </div>
+    </div>
+    <div class="edge" style="--c:var(--cream);background-color:var(--beige)"></div>
+    <div class="band beige">
+      <div class="wrap">
+        <h2>Was du bei uns findest</h2>
+        <div class="cards">
+          <article class="card" style="--c:var(--tomato)">
+            <div class="ico" aria-hidden="true">⏱</div>
+            <h3>Speed Puzzeln</h3>
+            <p>Wir organisieren die Österreichische Meistertschaft im Speed Puzzeln und nehmen an internationalen Meisterschaften teil.</p>
+          </article>
+          <article class="card" style="--c:var(--teal)">
+            <div class="ico" aria-hidden="true">⇄</div>
+            <h3>Puzzles tauschen</h3>
+            <p>Fertig gepuzzelt? Über unsere Tauschplattform findet dein Puzzle ein neues Zuhause – und du ein neues Puzzle.</p>
+          </article>
+          <article class="card" style="--c:var(--mustard)">
+            <div class="ico" aria-hidden="true">☺</div>
+            <h3>Gemeinschaft</h3>
+            <p>Wir organisieren Treffen, Turniere und Ausflüge mit Gleichgesinnten.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+    <div class="band">
+      <div class="wrap">
+        <div class="sectionhead">
+          <h2 style="margin:0">Aktuelles aus dem Verein</h2>
+          <a class="btn ghost" href="aktuelles.html">Alle Beiträge</a>
+        </div>
+        <div class="news" id="news-teaser"><!-- wird automatisch aus aktuelles.html befüllt --><p><a href="aktuelles.html">Zu den aktuellen Beiträgen →</a></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>Puzzleverein Österreich</h4>
+        <p style="opacity:.85;margin:0">Verein zur Förderung des Puzzelns<br>
+      <br>
+        <a href="https://www.instagram.com/puzzleverein_oesterreich/" target="_blank"><i class="fa fa-instagram" style="font-size: 24px;" aria-hidden="true"></i></a></p>
+     </p>
+      </div>
+      <div>
+        <h4>Verein</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="mitgliedschaft.html">Mitgliedschaft</a></li>
+          <li><a href="https://tauschen.puzzleverein.at/" target="_blank" rel="noopener">Puzzle Swap ↗</a></li>
+          <li><a href="https://meisterschaft.puzzleverein.at/" target="_blank" rel="noopener">Meisterschaft ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">© <span id="year"></span> Puzzleverein Österreich</div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
