@@ -30,10 +30,16 @@
   @media (prefers-reduced-motion:reduce){.bewerb,.bewerb:hover{transition:none;transform:none}}
 
   /* ===== Meisterschaft 2027: Info-Leiste, Zeitplan, Registrierung, FAQ ===== */
-  .edition{font-family:"Fraunces",Georgia,serif;font-weight:800;font-size:clamp(1.3rem,3vw,1.9rem);margin:0 0 22px;color:var(--mustard)}
+  .edition{font-family:"Fraunces",Georgia,serif;font-weight:800;font-size:clamp(1.3rem,3vw,1.9rem);margin:0 0 22px;color:#fff}
   .infos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:1040px}
   .info{display:flex;gap:14px;align-items:center;background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:var(--radius);padding:16px 18px;box-shadow:5px 5px 0 var(--ink)}
   .info svg{flex:none}
+  .info>div{min-width:0}
+  .info strong{hyphens:auto;overflow-wrap:break-word}
+  a.info{text-decoration:none;transition:transform .15s,box-shadow .15s}
+  a.info:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+  a.info:hover strong{color:var(--tomato)}
+  @media (prefers-reduced-motion:reduce){a.info,a.info:hover{transition:none;transform:none}}
   .info small{display:block;font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.72rem;color:var(--muted)}
   .info strong{display:block;font-family:"Fraunces",Georgia,serif;font-size:1.25rem;line-height:1.2}
   .info span{display:block;color:var(--muted);font-size:.95rem}
@@ -103,10 +109,12 @@
             <div>
               <small>Ort</small><strong>Franz-Fürst-Freizeitzentrum</strong><span>Eumigweg 1, 2351 Wiener Neudorf</span></div>
           </div>
-          <div class="info" href="#registrierung">
+          <a class="info" href="EINLINK" target="_blank" rel="noopener">
             <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#4b2a6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h9"/></svg>
             <div>
-              <small>ab 17.01.2027</small><strong><a href="EINLINK" target="_blank">Hier registrieren ↗</a></strong><span>auf jigsawpuzzleevents.org</span></div></a>
+              <small>ab 17.01.2027</small><strong>Hier registrieren ↗<span class="sr"> (öffnet in neuem Tab)</span></strong><span>auf jigsawpuzzleevents.org</span>
+            </div>
+          </a>
         </div>
       </div>
     </div>
