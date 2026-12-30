@@ -28,6 +28,49 @@ img{max-width:100%;display:block}
 .skip{position:absolute;left:-999px;top:8px;background:var(--mustard);color:var(--ink);padding:8px 14px;border-radius:8px;z-index:100;font-weight:700}
 .skip:focus{left:8px}
 
+
+/* ---------- Schriftarten ---------- */
+/* Fraunces – normal */
+@font-face {
+  font-family: "Fraunces";
+  src: url("Fraunces/Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf")
+    format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Fraunces – kursiv */
+@font-face {
+  font-family: "Fraunces";
+  src: url("Fraunces/Fraunces-Italic-VariableFont_SOFT,WONK,opsz,wght.ttf")
+    format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Nunito Sans – normal */
+@font-face {
+  font-family: "Nunito Sans";
+  src: url("Nunito_Sans/NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf")
+    format("truetype");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Nunito Sans – kursiv */
+@font-face {
+  font-family: "Nunito Sans";
+  src: url("Nunito_Sans/NunitoSans-Italic-VariableFont_YTLC,opsz,wdth,wght.ttf")
+    format("truetype");
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+
 /* ---------- Header ---------- */
 header.site{background:var(--plum);color:var(--beige);position:sticky;top:0;z-index:50}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
